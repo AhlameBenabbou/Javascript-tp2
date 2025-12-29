@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#box{width:150px;height:150px;background:blue;margin:20px 0;border-radius:5px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;transition:0.3s;}
+</style>
+</head>
+<body>
+<h1>EX 8 - Événements Souris</h1>
+<div id="box" 
+onmouseover="this.style.background='orange';document.getElementById('status').textContent='Survolé'"
+onmouseout="this.style.background='blue';document.getElementById('status').textContent='Normal'">Passer la souris</div>
+<p>État: <span id="status">Normal</span></p>
+</body>
+</html>

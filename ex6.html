@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.title{width:100%;padding:12px;background:#007bff;color:white;border:none;cursor:pointer;border-radius:4px;}
+#items{display:none;background:#f0f0f0;border:1px solid #ddd;}
+#items.show{display:block;}
+#items a{display:block;padding:12px;text-decoration:none;color:#333;border-bottom:1px solid #ddd;}
+#items a:hover{background:#e0e0e0;}
+</style>
+</head>
+<body>
+<h1>EX 6 - Menu Déroulant</h1>
+<button class="title" onclick="document.getElementById('items').classList.toggle('show')">Menu ▼</button>
+<div id="items">
+<a href="#">Accueil</a>
+<a href="#">À propos</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+</body>
+</html>

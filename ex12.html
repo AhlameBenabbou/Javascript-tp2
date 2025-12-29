@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;padding:20px;font-family:Arial;}
+.info{background:#f0f0f0;padding:15px;border-radius:4px;margin:20px 0;}
+#grid{display:grid;gap:15px;margin:20px 0;}
+.item{background:#007bff;color:white;padding:30px;border-radius:4px;text-align:center;font-weight:bold;}
+</style>
+</head>
+<body>
+<h1>EX 12 - Responsive</h1>
+<div class="info">
+<p>Largeur: <span id="w">0</span>px | Mode: <span id="m">Desktop</span></p>
+</div>
+<div id="grid">
+<div class="item">1</div>
+<div class="item">2</div>
+<div class="item">3</div>
+<div class="item">4</div>
+<div class="item">5</div>
+<div class="item">6</div>
+</div>
+<script>
+function resize(){
+let w=window.innerWidth;
+let g=document.getElementById('grid');
+let c,m;
+if(w<600){c=1;m='Mobile'}
+else if(w<1024){c=2;m='Tablette'}
+else{c=3;m='Desktop'}
+g.style.gridTemplateColumns='repeat('+c+',1fr)';
+document.getElementById('w').textContent=w;
+document.getElementById('m').textContent=m;
+}
+resize();
+window.addEventListener('resize',resize);
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#box{width:150px;height:150px;background:red;margin:20px 0;border-radius:5px;}
+button{padding:10px 20px;cursor:pointer;background:#007bff;color:white;border:none;border-radius:4px;}
+</style>
+</head>
+<body>
+<h1>EX 1 - Changer couleur</h1>
+<div id="box"></div>
+<button onclick="let c=['red','blue','green','yellow'];document.getElementById('box').style.background=c[Math.floor(Math.random()*c.length)]">Changer couleur</button>
+</body>
+</html>

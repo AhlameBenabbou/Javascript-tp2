@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.zone{border:2px dashed #ccc;padding:20px;margin:20px 0;min-height:80px;border-radius:5px;}
+.zone.drag-over{background:#f0f0f0;}
+.item{background:#007bff;color:white;padding:15px;margin:5px;border-radius:4px;cursor:move;display:inline-block;}
+</style>
+</head>
+<body>
+<h1>EX 14 - Drag & Drop</h1>
+<div class="zone" id="z1">
+<div class="item" draggable="true" ondragstart="event.dataTransfer.effectAllowed='move';event.dataTransfer.setData('text/html',this.innerHTML)">Élément 1</div>
+<div class="item" draggable="true" ondragstart="event.dataTransfer.effectAllowed='move';event.dataTransfer.setData('text/html',this.innerHTML)">Élément 2</div>
+</div>
+<div class="zone" id="z2" 
+ondragover="event.preventDefault();event.currentTarget.classList.add('drag-over')"
+ondragleave="event.currentTarget.classList.remove('drag-over')"
+ondrop="event.preventDefault();event.currentTarget.classList.remove('drag-over');let div=document.createElement('div');div.className='item';div.draggable=true;div.ondragstart=function(){event.dataTransfer.setData('text/html',this.innerHTML)};div.innerHTML=event.dataTransfer.getData('text/html');this.appendChild(div)">
+Déposez ici
+</div>
+</body>
+</html>
